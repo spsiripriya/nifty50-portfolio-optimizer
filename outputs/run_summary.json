@@ -1,0 +1,19 @@
+{
+  "dataset": "Nifty 50 Historical Stock Data (25 Years)",
+  "period_used_years": 5,
+  "latest_date": "2026-01-29",
+  "stocks_used": 49,
+  "target_return": 0.2299712200845137,
+  "risk_free_rate": 0.065,
+  "max_stock_weight": 0.2,
+  "sector_limit": 0.35,
+  "best_portfolio_by_sharpe": {
+    "Portfolio": "Maximum Sharpe",
+    "Expected_Return": 0.3046458377369084,
+    "Volatility": 0.15481990724955075,
+    "Sharpe": 1.5479006672612756,
+    "Beta": 0.346009938850887,
+    "Max_Drawdown": -0.18820449724086585,
+    "Holdings": 12
+  }
+}
